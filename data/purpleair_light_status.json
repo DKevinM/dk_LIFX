@@ -1,10 +1,10 @@
 {
-  "generated_at_utc": "2026-12-15T22:04:48.462345+00:00",
+  "generated_at_utc": "2026-12-15T22:33:29.875249+00:00",
   "sensors": [
     {
       "sensor_index": 83971,
-      "last_seen": 1797372205,
-      "last_seen_iso_utc": "2026-12-15T22:03:25+00:00",
+      "last_seen": 1797373984,
+      "last_seen_iso_utc": "2026-12-15T22:33:04+00:00",
       "humidity": 36,
       "pm25_atm": 0.0,
       "pm25_atm_a": 0.0,
@@ -20,8 +20,8 @@
     },
     {
       "sensor_index": 91545,
-      "last_seen": 1797372105,
-      "last_seen_iso_utc": "2026-12-15T22:01:45+00:00",
+      "last_seen": 1797373906,
+      "last_seen_iso_utc": "2026-12-15T22:31:46+00:00",
       "humidity": 35,
       "pm25_atm": 0.0,
       "pm25_atm_a": 0.0,
@@ -37,8 +37,8 @@
     },
     {
       "sensor_index": 166965,
-      "last_seen": 1797372211,
-      "last_seen_iso_utc": "2026-12-15T22:03:31+00:00",
+      "last_seen": 1797373891,
+      "last_seen_iso_utc": "2026-12-15T22:31:31+00:00",
       "humidity": 34,
       "pm25_atm": 0.0,
       "pm25_atm_a": 0.0,
@@ -54,9 +54,9 @@
     },
     {
       "sensor_index": 249949,
-      "last_seen": 1797372222,
-      "last_seen_iso_utc": "2026-12-15T22:03:42+00:00",
-      "humidity": 34,
+      "last_seen": 1797373903,
+      "last_seen_iso_utc": "2026-12-15T22:31:43+00:00",
+      "humidity": 33,
       "pm25_atm": 0.0,
       "pm25_atm_a": 0.0,
       "pm25_atm_b": 0.0,
@@ -88,7 +88,7 @@
     "confidence": "high"
   },
   "comparison": {
-    "timestamp_utc": "2026-12-15T22:04:48.301536+00:00",
+    "timestamp_utc": "2026-12-15T22:33:29.778991+00:00",
     "n_sensors_used": 4,
     "used_sensor_indices": "83971;91545;166965;249949",
     "pm25_corr_avg": 0.0,
