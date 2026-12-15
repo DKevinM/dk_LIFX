@@ -1,11 +1,11 @@
 {
-  "generated_at_utc": "2026-12-15T21:32:46.308179+00:00",
+  "generated_at_utc": "2026-12-15T22:04:48.462345+00:00",
   "sensors": [
     {
       "sensor_index": 83971,
-      "last_seen": 1797370263,
-      "last_seen_iso_utc": "2026-12-15T21:31:03+00:00",
-      "humidity": 37,
+      "last_seen": 1797372205,
+      "last_seen_iso_utc": "2026-12-15T22:03:25+00:00",
+      "humidity": 36,
       "pm25_atm": 0.0,
       "pm25_atm_a": 0.0,
       "pm25_atm_b": 0.0,
@@ -20,9 +20,9 @@
     },
     {
       "sensor_index": 91545,
-      "last_seen": 1797370305,
-      "last_seen_iso_utc": "2026-12-15T21:31:45+00:00",
-      "humidity": 36,
+      "last_seen": 1797372105,
+      "last_seen_iso_utc": "2026-12-15T22:01:45+00:00",
+      "humidity": 35,
       "pm25_atm": 0.0,
       "pm25_atm_a": 0.0,
       "pm25_atm_b": 0.0,
@@ -37,9 +37,9 @@
     },
     {
       "sensor_index": 166965,
-      "last_seen": 1797370290,
-      "last_seen_iso_utc": "2026-12-15T21:31:30+00:00",
-      "humidity": 36,
+      "last_seen": 1797372211,
+      "last_seen_iso_utc": "2026-12-15T22:03:31+00:00",
+      "humidity": 34,
       "pm25_atm": 0.0,
       "pm25_atm_a": 0.0,
       "pm25_atm_b": 0.0,
@@ -54,9 +54,9 @@
     },
     {
       "sensor_index": 249949,
-      "last_seen": 1797370302,
-      "last_seen_iso_utc": "2026-12-15T21:31:42+00:00",
-      "humidity": 35,
+      "last_seen": 1797372222,
+      "last_seen_iso_utc": "2026-12-15T22:03:42+00:00",
+      "humidity": 34,
       "pm25_atm": 0.0,
       "pm25_atm_a": 0.0,
       "pm25_atm_b": 0.0,
@@ -88,7 +88,7 @@
     "confidence": "high"
   },
   "comparison": {
-    "timestamp_utc": "2026-12-15T21:32:46.216523+00:00",
+    "timestamp_utc": "2026-12-15T22:04:48.301536+00:00",
     "n_sensors_used": 4,
     "used_sensor_indices": "83971;91545;166965;249949",
     "pm25_corr_avg": 0.0,
@@ -106,7 +106,7 @@
     "station3_km": 61.42,
     "station3_aqhi": 2.0,
     "eaqhi_map": 2,
-    "eaqhi_map_note": "PurpleAir + regional O3 30 / NO2 3 ppb",
+    "eaqhi_map_note": "PurpleAir + regional O3 31 / NO2 2 ppb",
     "eaqhi_shown": 2,
     "official_weighted_avg": 2.0,
     "official_rounded": 2,
