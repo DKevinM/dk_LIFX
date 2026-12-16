@@ -1,11 +1,11 @@
 {
-  "generated_at_utc": "2026-12-15T23:32:15.568737+00:00",
+  "generated_at_utc": "2026-12-16T00:11:19.204615+00:00",
   "sensors": [
     {
       "sensor_index": 83971,
-      "last_seen": 1797377464,
-      "last_seen_iso_utc": "2026-12-15T23:31:04+00:00",
-      "humidity": 36,
+      "last_seen": 1797379744,
+      "last_seen_iso_utc": "2026-12-16T00:09:04+00:00",
+      "humidity": 37,
       "pm25_atm": 0.0,
       "pm25_atm_a": 0.0,
       "pm25_atm_b": 0.0,
@@ -20,9 +20,9 @@
     },
     {
       "sensor_index": 91545,
-      "last_seen": 1797377507,
-      "last_seen_iso_utc": "2026-12-15T23:31:47+00:00",
-      "humidity": 34,
+      "last_seen": 1797379787,
+      "last_seen_iso_utc": "2026-12-16T00:09:47+00:00",
+      "humidity": 35,
       "pm25_atm": 0.0,
       "pm25_atm_a": 0.0,
       "pm25_atm_b": 0.0,
@@ -37,8 +37,8 @@
     },
     {
       "sensor_index": 166965,
-      "last_seen": 1797377491,
-      "last_seen_iso_utc": "2026-12-15T23:31:31+00:00",
+      "last_seen": 1797379772,
+      "last_seen_iso_utc": "2026-12-16T00:09:32+00:00",
       "humidity": 34,
       "pm25_atm": 0.0,
       "pm25_atm_a": 0.0,
@@ -54,9 +54,9 @@
     },
     {
       "sensor_index": 249949,
-      "last_seen": 1797377288,
-      "last_seen_iso_utc": "2026-12-15T23:28:08+00:00",
-      "humidity": 34,
+      "last_seen": 1797379787,
+      "last_seen_iso_utc": "2026-12-16T00:09:47+00:00",
+      "humidity": 36,
       "pm25_atm": 0.0,
       "pm25_atm_a": 0.0,
       "pm25_atm_b": 0.0,
@@ -88,7 +88,7 @@
     "confidence": "high"
   },
   "comparison": {
-    "timestamp_utc": "2026-12-15T23:32:15.498407+00:00",
+    "timestamp_utc": "2026-12-16T00:11:19.121617+00:00",
     "n_sensors_used": 4,
     "used_sensor_indices": "83971;91545;166965;249949",
     "pm25_corr_avg": 0.0,
@@ -106,7 +106,7 @@
     "station3_km": 61.42,
     "station3_aqhi": 2.0,
     "eaqhi_map": 2,
-    "eaqhi_map_note": "PurpleAir + regional O3 32 / NO2 2 ppb",
+    "eaqhi_map_note": "PurpleAir + regional O3 34 / NO2 1 ppb",
     "eaqhi_shown": 2,
     "official_weighted_avg": 2.0,
     "official_rounded": 2,
